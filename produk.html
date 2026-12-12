@@ -1,0 +1,558 @@
+
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#603719">
+
+    <title>Produk | Ikan Salai Bang AL</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@700;800&family=DM+Serif+Display:ital@0;1&family=Inria+Serif:wght@400;700&family=Onest:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script defer src="js/config.js"></script>
+    <script defer src="js/cart.js"></script>
+    <script defer src="js/site.js"></script>
+</head>
+
+<body data-page="products">
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a
+            class="brand"
+            href="index.html"
+            aria-label="Ikan Salai Bang AL - Beranda"
+        >
+            <img src="assets/logo footer.png" alt="Logo Ikan Salai Bang AL">
+        </a>
+
+        <button
+            class="menu-btn"
+            aria-label="Buka navigasi"
+            aria-expanded="false"
+        >
+            ☰
+        </button>
+
+        <nav class="nav-links">
+            <a data-nav="home" href="index.html">beranda</a>
+            <a data-nav="products" href="produk.html">produk</a>
+            <a data-nav="contact" href="kontak.html">kontak</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="cart-open" aria-label="Buka keranjang">
+                <img
+                    class="cart-icon"
+                    src="assets/keranjang icon putih.png"
+                    alt=""
+                    onerror="this.onerror=null;this.src='assets/cart-white.svg'"
+                >
+                <span class="cart-count">0</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO PRODUK -->
+        <section class="page-hero product-hero">
+            <span class="eyebrow">PILIHAN IKAN SALAI</span>
+            <h1>Produk Kami</h1>
+            <p>Aneka pilihan ikan salai dengan cita rasa khas Riau.</p>
+        </section>
+
+        <!-- KEUNGGULAN PRODUK -->
+        <section class="benefit-strip section-width">
+
+            <article>
+                <img
+                    class="benefit-icon"
+                    src="assets/icon kualitas/asap icon.png"
+                    alt=""
+                >
+                <span>Aroma Asap<br>Tradisional</span>
+            </article>
+
+            <article>
+                <img
+                    class="benefit-icon"
+                    src="assets/icon kualitas/kualitas icon.png"
+                    alt=""
+                >
+                <span>Kualitas<br>Terjaga</span>
+            </article>
+
+            <article>
+                <img
+                    class="benefit-icon"
+                    src="assets/icon kualitas/awet icon.png"
+                    alt=""
+                >
+                <span>Tahan<br>3 Bulan</span>
+            </article>
+
+            <article>
+                <img
+                    class="benefit-icon"
+                    src="assets/icon kualitas/pengiriman icon.png"
+                    alt=""
+                >
+                <span>Pengiriman<br>Seluruh Indonesia</span>
+            </article>
+
+        </section>
+
+        <!-- DAFTAR PRODUK -->
+        <section class="product-list section-width">
+
+            <div class="section-heading">
+                <span class="eyebrow">KATALOG LENGKAP</span>
+                <h2>Produk Ikan Salai Bang AL</h2>
+                <p>Pilih ukuran dan varian sesuai kebutuhanmu.</p>
+            </div>
+
+            <!-- PRODUK 1 KG -->
+            <div class="product-group">
+
+                <div class="product-group-title">
+                    <span class="eyebrow">UKURAN KEMASAN</span>
+                    <h3>Pilihan 1 kg</h3>
+                    <p>Praktis untuk dinikmati bersama keluarga.</p>
+                </div>
+
+                <div class="product-list-grid">
+
+                    <!-- PATIN 1 KG -->
+                    <article class="product-row">
+                        <div class="product-photo">
+                            <img
+                                src="assets/produk/ikan patin.png"
+                                onerror="this.onerror=null;this.src='assets/produk/ikan patin.png'"
+                                alt="Ikan Salai Patin 1 kg"
+                            >
+                        </div>
+
+                        <div class="product-info">
+                            <span class="product-weight">1 kg</span>
+                            <h3>Ikan Salai Patin</h3>
+
+                            <span
+                                class="price"
+                                data-price-label="patin1"
+                            >
+                                Memuat harga...
+                            </span>
+
+                            <p>
+                                Ikan patin pilihan dengan aroma asap khas
+                                dan daging yang lembut.
+                            </p>
+
+                            <button
+                                class="btn btn-brown add-to-cart"
+                                data-product="patin1"
+                            >
+                                <img
+                                    class="button-cart-icon"
+                                    src="assets/keranjang icon putih.png"
+                                    alt=""
+                                    onerror="this.onerror=null;this.src='assets/keranjang icon putih.png'"
+                                >
+                                BELI SEKARANG
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- LELE 1 KG -->
+                    <article class="product-row">
+                        <div class="product-photo">
+                            <img
+                                src="assets/produk/ikan lele.png"
+                                onerror="this.onerror=null;this.src='assets/produk/ikan lele.png'"
+                                alt="Ikan Salai Lele 1 kg"
+                            >
+                        </div>
+
+                        <div class="product-info">
+                            <span class="product-weight">1 kg</span>
+                            <h3>Ikan Salai Lele</h3>
+
+                            <span
+                                class="price"
+                                data-price-label="lele1"
+                            >
+                                Memuat harga...
+                            </span>
+
+                            <p>
+                                Ikan lele pilihan dengan cita rasa gurih
+                                dan aroma asap tradisional.
+                            </p>
+
+                            <button
+                                class="btn btn-brown add-to-cart"
+                                data-product="lele1"
+                            >
+                                <img
+                                    class="button-cart-icon"
+                                    src="assets/keranjang icon putih.png"
+                                    alt=""
+                                    onerror="this.onerror=null;this.src='assets/cart-white.svg'"
+                                >
+                                BELI SEKARANG
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- BUNDLING 1 KG -->
+                    <article class="product-row">
+                        <div class="product-photo">
+                            <img
+                                src="assets/produk/bundling.png"
+                                onerror="this.onerror=null;this.src='assets/produk/bundling.png'"
+                                alt="Ikan Salai Bundling 1 kg"
+                            >
+                        </div>
+
+                        <div class="product-info">
+                            <span class="product-weight">1 kg</span>
+                            <h3>Ikan Salai Bundling</h3>
+
+                            <span
+                                class="price"
+                                data-price-label="bundling1"
+                            >
+                                Memuat harga...
+                            </span>
+
+                            <p>
+                                Paket pilihan ikan salai patin dan lele
+                                dalam satu kemasan.
+                            </p>
+
+                            <button
+                                class="btn btn-brown add-to-cart"
+                                data-product="bundling1"
+                            >
+                                <img
+                                    class="button-cart-icon"
+                                    src="assets/keranjang icon putih.png"
+                                    alt=""
+                                    onerror="this.onerror=null;this.src='assets/cart-white.svg'"
+                                >
+                                BELI SEKARANG
+                            </button>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+
+            <!-- PRODUK 2 KG -->
+            <div class="product-group">
+
+                <div class="product-group-title">
+                    <span class="eyebrow">UKURAN KEMASAN</span>
+                    <h3>Pilihan 2 kg</h3>
+                    <p>Ukuran lebih besar untuk stok dan kebutuhan bersama.</p>
+                </div>
+
+                <div class="product-list-grid">
+
+                    <!-- PATIN 2 KG -->
+                    <article class="product-row">
+                        <div class="product-photo">
+                            <img
+                                src="assets/produk/ikan patin.png"
+                                onerror="this.onerror=null;this.src='assets/produk/ikan patin.png'"
+                                alt="Ikan Salai Patin 2 kg"
+                            >
+                        </div>
+
+                        <div class="product-info">
+                            <span class="product-weight">2 kg</span>
+                            <h3>Ikan Salai Patin</h3>
+
+                            <span
+                                class="price"
+                                data-price-label="patin2"
+                            >
+                                Memuat harga...
+                            </span>
+
+                            <p>
+                                Ikan salai patin dalam kemasan 2 kg.
+                            </p>
+
+                            <button
+                                class="btn btn-brown add-to-cart"
+                                data-product="patin2"
+                            >
+                                <img
+                                    class="button-cart-icon"
+                                    src="assets/keranjang icon putih.png"
+                                    alt=""
+                                    onerror="this.onerror=null;this.src='assets/cart-white.svg'"
+                                >
+                                BELI SEKARANG
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- LELE 2 KG -->
+                    <article class="product-row">
+                        <div class="product-photo">
+                            <img
+                                src="assets/produk/ikan lele.png"
+                                onerror="this.onerror=null;this.src='assets/produk/ikan lele.png'"
+                                alt="Ikan Salai Lele 2 kg"
+                            >
+                        </div>
+
+                        <div class="product-info">
+                            <span class="product-weight">2 kg</span>
+                            <h3>Ikan Salai Lele</h3>
+
+                            <span
+                                class="price"
+                                data-price-label="lele2"
+                            >
+                                Memuat harga...
+                            </span>
+
+                            <p>
+                                Ikan salai lele dalam kemasan 2 kg.
+                            </p>
+
+                            <button
+                                class="btn btn-brown add-to-cart"
+                                data-product="lele2"
+                            >
+                                <img
+                                    class="button-cart-icon"
+                                    src="assets/keranjang icon putih.png"
+                                    alt=""
+                                    onerror="this.onerror=null;this.src='assets/keranjang icon putih.png'"
+                                >
+                                BELI SEKARANG
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- BUNDLING 2 KG -->
+                    <article class="product-row">
+                        <div class="product-photo">
+                            <img
+                                src="assets/produk/bundling.png"
+                                onerror="this.onerror=null;this.src='assets/produk/bundling.png'"
+                                alt="Ikan Salai Bundling 2 kg"
+                            >
+                        </div>
+
+                        <div class="product-info">
+                            <span class="product-weight">2 kg</span>
+                            <h3>Ikan Salai Bundling</h3>
+
+                            <span
+                                class="price"
+                                data-price-label="bundling2"
+                            >
+                                Memuat harga...
+                            </span>
+
+                            <p>
+                                Paket bundling ikan salai patin dan lele
+                                ukuran 2 kg.
+                            </p>
+
+                            <button
+                                class="btn btn-brown add-to-cart"
+                                data-product="bundling2"
+                            >
+                                <img
+                                    class="button-cart-icon"
+                                    src="assets/keranjang icon putih.png"
+                                    alt=""
+                                    onerror="this.onerror=null;this.src='assets/keranjang icon putih.png'"
+                                >
+                                BELI SEKARANG
+                            </button>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-grid">
+
+            <a
+                class="footer-brand"
+                href="index.html"
+                aria-label="Ikan Salai Bang AL - Beranda"
+            >
+                <img
+                    src="assets/logo footer.png"
+                    alt="Logo Ikan Salai Bang AL"
+                >
+
+                <small>
+                    © 2026 Ikan Salai Bang AL<br>
+                    Hak Cipta Dilindungi.
+                </small>
+            </a>
+
+            <nav aria-label="Navigasi footer">
+                <a href="index.html">Beranda</a>
+                <a href="produk.html">Produk</a>
+                <a href="kontak.html">Kontak</a>
+            </nav>
+
+            <div class="social-list">
+
+                <a href="#" data-social="facebook" aria-label="Facebook">
+                    <img src="assets/social/facebook.png" alt="">
+                    <span>@ikansalaibang.al</span>
+                </a>
+
+                <a href="#" data-social="instagram" aria-label="Instagram">
+                    <img src="assets/social/instagram.png" alt="">
+                    <span>@1kansalai.al</span>
+                </a>
+
+                <a href="#" data-social="tiktok" aria-label="TikTok">
+                    <img src="assets/social/tiktok.png" alt="">
+                    <span>@ikan.salai.bang.al</span>
+                </a>
+
+            </div>
+        </div>
+
+        <div class="footer-pattern" aria-hidden="true"></div>
+
+    </footer>
+
+    <!-- NOTIFIKASI -->
+    <div class="toast" role="status" aria-live="polite"></div>
+
+    <!-- KERANJANG BELANJA -->
+    <div class="drawer-backdrop"></div>
+
+    <aside
+        class="cart-drawer"
+        aria-label="Keranjang belanja"
+        aria-hidden="true"
+    >
+
+        <div class="drawer-head">
+            <div>
+                <span class="eyebrow">PESANAN KAMU</span>
+                <h2>Keranjang Belanja</h2>
+            </div>
+
+            <button class="cart-close" aria-label="Tutup keranjang">
+                ×
+            </button>
+        </div>
+
+        <div class="cart-items"></div>
+
+        <div class="cart-empty">
+            Keranjang kamu masih kosong. Yuk, pilih ikan salai favoritmu!
+        </div>
+
+        <div class="cart-summary">
+
+            <div class="summary-line">
+                <span>Subtotal</span>
+                <strong class="cart-subtotal">Rp0</strong>
+            </div>
+
+            <p class="price-warning" hidden>
+                Harga beberapa produk perlu dikonfirmasi melalui WhatsApp.
+            </p>
+
+            <button class="btn btn-brown checkout-start">
+                Lanjut Pesan
+            </button>
+
+        </div>
+    </aside>
+
+    <!-- CHECKOUT -->
+    <div class="checkout-modal" aria-hidden="true">
+
+        <div class="checkout-card">
+
+            <button class="checkout-close" aria-label="Tutup">
+                ×
+            </button>
+
+            <span class="eyebrow">SELANGKAH LAGI</span>
+            <h2>Data Pemesan</h2>
+
+            <p>
+                Lengkapi data berikut sebelum mengirim pesanan.
+            </p>
+
+            <form id="checkout-form">
+
+                <label>
+                    Nama lengkap
+                    <input
+                        name="name"
+                        required
+                        placeholder="Masukkan nama lengkap"
+                    >
+                </label>
+
+                <label>
+                    Nomor WhatsApp
+                    <input
+                        name="phone"
+                        required
+                        inputmode="tel"
+                        placeholder="08xxxxxxxxxx"
+                    >
+                </label>
+
+                <label>
+                    Catatan pesanan
+                    <textarea
+                        name="notes"
+                        rows="2"
+                        placeholder="Alamat atau catatan tambahan"
+                    ></textarea>
+                </label>
+
+                <button class="btn btn-brown" type="submit">
+                    Konfirmasi Pesanan via WhatsApp
+                </button>
+
+            </form>
+
+            <small>
+                Pesanan akan dikirim ke WhatsApp untuk konfirmasi harga
+                dan ketersediaan.
+            </small>
+
+        </div>
+    </div>
+
+</body>
+</html>

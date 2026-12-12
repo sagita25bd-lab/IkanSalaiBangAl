@@ -1,0 +1,484 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#603719">
+
+  <title>Kontak | Ikan Salai Bang AL</title>
+
+  <!-- GOOGLE FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@700;800&family=DM+Serif+Display:ital@0;1&family=Inria+Serif:wght@400;700&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- JAVASCRIPT -->
+  <script defer src="js/config.js"></script>
+  <script defer src="js/cart.js"></script>
+  <script defer src="js/site.js"></script>
+</head>
+
+<body data-page="contact">
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar">
+
+    <a class="brand" href="index.html" aria-label="Ikan Salai Bang AL - Beranda">
+      <img src="assets/logo footer.png" alt="Logo Ikan Salai Bang AL">
+    </a>
+
+    <button class="menu-btn" aria-label="Buka navigasi" aria-expanded="false">
+      ☰
+    </button>
+
+    <nav class="nav-links">
+      <a data-nav="home" href="index.html">beranda</a>
+      <a data-nav="products" href="produk.html">produk</a>
+      <a data-nav="contact" href="kontak.html">kontak</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="cart-open" aria-label="Buka keranjang">
+        <img
+          class="cart-icon"
+          src="assets/keranjang icon putih.png"
+          alt=""
+          onerror="this.onerror=null;this.src='assets/cart-white.svg'">
+        <span class="cart-count">0</span>
+      </button>
+    </div>
+
+  </header>
+
+
+  <main>
+
+    <!-- ================= HERO KONTAK ================= -->
+    <section class="page-hero contact-hero">
+
+      <span class="eyebrow">KAMI SIAP MEMBANTU</span>
+
+      <h1>Hubungi Kami</h1>
+
+      <p>
+        Punya pertanyaan atau ingin memesan?
+        Silakan hubungi kami melalui kontak berikut.
+      </p>
+
+    </section>
+
+
+    <!-- ================= INFORMASI KONTAK ================= -->
+    <section class="contact-panels section-width">
+
+      <!-- INFORMASI KONTAK -->
+      <article class="contact-card">
+
+        <span class="eyebrow">INFORMASI KONTAK</span>
+
+        <h2>Terhubung dengan Kami</h2>
+
+        <a
+          class="contact-line"
+          href="https://wa.me/6288211745140"
+          target="_blank"
+          rel="noopener">
+
+          <img src="assets/social/whatsapp.png" alt="WhatsApp">
+
+          <span>
+            <strong>WhatsApp</strong>
+            <small>+62 882-1174-5140</small>
+          </span>
+
+        </a>
+
+
+        <a class="contact-line" href="#" data-social="instagram">
+
+          <img src="assets/social/instagram.png" alt="Instagram">
+
+          <span>
+            <strong>Instagram</strong>
+            <small>@ikansalaibang.al</small>
+          </span>
+
+        </a>
+
+
+        <a class="contact-line" href="#" data-social="facebook">
+
+          <img src="assets/social/facebook.png" alt="Facebook">
+
+          <span>
+            <strong>Facebook</strong>
+            <small>Ikan Salai Bang AL</small>
+          </span>
+
+        </a>
+
+
+        <a class="contact-line" href="#" data-social="tiktok">
+
+          <img src="assets/social/tiktok.png" alt="TikTok">
+
+          <span>
+            <strong>TikTok</strong>
+            <small>@ikan.salai.bang.al</small>
+          </span>
+
+        </a>
+
+
+        <div class="contact-line">
+
+          <span class="location-symbol">⌖</span>
+
+          <span>
+            <strong>Lokasi Usaha</strong>
+            <small>Jalan Uka, Pekanbaru, Riau</small>
+          </span>
+
+        </div>
+
+      </article>
+
+
+      <!-- FORM PERTANYAAN -->
+      <form class="contact-card contact-form" id="contact-form">
+
+        <span class="eyebrow">KIRIM PERTANYAAN</span>
+
+        <h2>Kirim Pesan untuk Kami</h2>
+
+        <label>
+          Nama Lengkap
+          <input
+            name="name"
+            required
+            placeholder="Masukkan nama lengkap Anda">
+        </label>
+
+        <label>
+          Nomor WhatsApp
+          <input
+            name="phone"
+            required
+            inputmode="tel"
+            placeholder="08xxxxxxxxxx">
+        </label>
+
+        <label>
+          Pesan
+          <textarea
+            name="message"
+            rows="4"
+            required
+            placeholder="Tulis pesan atau pertanyaan Anda..."></textarea>
+        </label>
+
+        <button class="btn btn-brown" type="submit">
+          Kirim Pesan Sekarang <span>↗</span>
+        </button>
+
+      </form>
+
+    </section>
+
+
+
+    <!-- ================= LOKASI DAN WHATSAPP ================= -->
+    <section class="location-section section-width">
+
+      <!-- JUDUL UTAMA -->
+      <div class="location-heading">
+
+        <span class="eyebrow">TEMUKAN DAN HUBUNGI KAMI</span>
+
+        <h2>Kami Siap Terhubung dengan Anda</h2>
+
+        <p>
+          Kunjungi lokasi usaha kami atau hubungi kami untuk
+          mendapatkan informasi dan melakukan pemesanan
+          produk Ikan Salai Bang AL.
+        </p>
+
+      </div>
+
+
+      <!-- DUA KARTU -->
+      <div class="location-contact-grid">
+
+
+        <!-- KARTU GOOGLE MAPS -->
+        <div class="location-contact-card">
+
+          <div class="location-card-info">
+
+            <span class="location-card-icon">⌖</span>
+
+            <div>
+
+              <h3>Kunjungi Lokasi Kami</h3>
+
+              <p>
+                Jalan Uka, Pekanbaru, Riau.
+                Temukan lokasi usaha kami melalui peta berikut.
+              </p>
+
+              <a
+                class="text-link"
+                href="https://maps.app.goo.gl/sfqys7MDkEFa9vX8A"
+                target="_blank"
+                rel="noopener">
+                Buka Google Maps →
+              </a>
+
+            </div>
+
+          </div>
+
+
+          <div class="map-frame">
+
+            <iframe
+              title="Peta Lokasi Ikan Salai Bang AL"
+              src="https://www.google.com/maps?q=Jalan%20Uka%2C%20Pekanbaru%2C%20Riau&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+
+          </div>
+
+        </div>
+
+
+
+        <!-- KARTU WHATSAPP -->
+        <div class="location-contact-card whatsapp-location-card">
+
+          <div class="location-card-info">
+
+            <span class="location-card-icon">✆</span>
+
+            <div>
+
+              <h3>Hubungi Kami via WhatsApp</h3>
+
+              <p>
+                Pindai QR Code berikut untuk bertanya,
+                mendapatkan informasi, atau melakukan
+                pemesanan secara langsung.
+              </p>
+
+            </div>
+
+          </div>
+
+
+          <div class="whatsapp-qr">
+
+            <a
+              href="https://wa.me/6288211745140"
+              target="_blank"
+              rel="noopener"
+              aria-label="Hubungi WhatsApp Ikan Salai Bang AL">
+
+              <img
+                src="assets/qr-code.png"
+                alt="QR Code WhatsApp Ikan Salai Bang AL">
+
+            </a>
+
+            <strong>Scan untuk Memulai Percakapan</strong>
+
+            <small>+62 882-1174-5140</small>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+
+    <div class="footer-grid">
+
+      <a
+        class="footer-brand"
+        href="index.html"
+        aria-label="Ikan Salai Bang AL - Beranda">
+
+        <img src="assets/logo footer.png" alt="Logo Ikan Salai Bang AL">
+
+        <small>
+          © 2026 Ikan Salai Bang AL<br>
+          Hak Cipta Dilindungi.
+        </small>
+
+      </a>
+
+
+      <nav aria-label="Navigasi footer">
+
+        <a href="index.html">Beranda</a>
+        <a href="produk.html">Produk</a>
+        <a href="kontak.html">Kontak</a>
+
+      </nav>
+
+
+      <div class="social-list">
+
+        <a href="#" data-social="facebook" aria-label="Facebook">
+          <img src="assets/social/facebook.png" alt="">
+          <span>@ikansalaibang.al</span>
+        </a>
+
+        <a href="#" data-social="instagram" aria-label="Instagram">
+          <img src="assets/social/instagram.png" alt="">
+          <span>@1kansalai.al</span>
+        </a>
+
+        <a href="#" data-social="tiktok" aria-label="TikTok">
+          <img src="assets/social/tiktok.png" alt="">
+          <span>@ikan.salai.bang.al</span>
+        </a>
+
+      </div>
+
+    </div>
+
+    <div class="footer-pattern" aria-hidden="true"></div>
+
+  </footer>
+
+
+
+  <!-- ================= TOAST ================= -->
+  <div class="toast" role="status" aria-live="polite"></div>
+
+
+
+  <!-- ================= KERANJANG ================= -->
+  <div class="drawer-backdrop"></div>
+
+  <aside class="cart-drawer" aria-label="Keranjang belanja" aria-hidden="true">
+
+    <div class="drawer-head">
+
+      <div>
+        <span class="eyebrow">PESANAN KAMU</span>
+        <h2>Keranjang Belanja</h2>
+      </div>
+
+      <button class="cart-close" aria-label="Tutup keranjang">
+        ×
+      </button>
+
+    </div>
+
+
+    <div class="cart-items"></div>
+
+    <div class="cart-empty">
+      Keranjang kamu masih kosong.
+      Yuk, pilih ikan salai favoritmu!
+    </div>
+
+
+    <div class="cart-summary">
+
+      <div class="summary-line">
+        <span>Subtotal</span>
+        <strong class="cart-subtotal">Rp0</strong>
+      </div>
+
+      <p class="price-warning" hidden>
+        Harga beberapa produk perlu dikonfirmasi melalui WhatsApp.
+      </p>
+
+      <button class="btn btn-brown checkout-start">
+        Lanjut Pesan
+      </button>
+
+    </div>
+
+  </aside>
+
+
+
+  <!-- ================= CHECKOUT MODAL ================= -->
+  <div class="checkout-modal" aria-hidden="true">
+
+    <div class="checkout-card">
+
+      <button class="checkout-close" aria-label="Tutup">
+        ×
+      </button>
+
+      <span class="eyebrow">SELANGKAH LAGI</span>
+
+      <h2>Data Pemesan</h2>
+
+      <p>
+        Lengkapi data berikut sebelum mengirim pesanan.
+      </p>
+
+
+      <form id="checkout-form">
+
+        <label>
+          Nama lengkap
+          <input
+            name="name"
+            required
+            placeholder="Masukkan nama lengkap">
+        </label>
+
+        <label>
+          Nomor WhatsApp
+          <input
+            name="phone"
+            required
+            inputmode="tel"
+            placeholder="08xxxxxxxxxx">
+        </label>
+
+        <label>
+          Catatan pesanan
+          <textarea
+            name="notes"
+            rows="2"
+            placeholder="Alamat atau catatan tambahan"></textarea>
+        </label>
+
+        <button class="btn btn-brown" type="submit">
+          Konfirmasi Pesanan via WhatsApp
+        </button>
+
+      </form>
+
+      <small>
+        Pesanan akan dikirim ke WhatsApp untuk konfirmasi harga dan ketersediaan.
+      </small>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
