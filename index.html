@@ -1,98 +1,828 @@
+
 <!doctype html>
 <html lang="id">
+
 <head>
 
-  <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9G3B2QYKJD"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-9G3B2QYKJD');
-  </script>
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-9G3B2QYKJD"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
 
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#603719">
-  <meta name="description" content="Ikan Salai Bang AL — ikan salai khas Riau, dari asap lahir rasa.">
-  <title>Beranda | Ikan Salai Bang AL</title>
+        function gtag() {
+            dataLayer.push(arguments);
+        }
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@700;800&family=DM+Serif+Display:ital@0;1&family=Inria+Serif:wght@400;700&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+        gtag('js', new Date());
+        gtag('config', 'G-9G3B2QYKJD');
+    </script>
 
-  <script defer src="js/config.js"></script>
-  <script defer src="js/cart.js"></script>
-  <script defer src="js/site.js"></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#603719">
+
+    <meta name="description"
+        content="Ikan Salai Bang AL — ikan salai khas Riau, dari asap lahir rasa.">
+
+    <title>Beranda | Ikan Salai Bang AL</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@700;800&family=DM+Serif+Display:ital@0;1&family=Inria+Serif:wght@400;700&family=Onest:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- JavaScript -->
+    <script defer src="js/config.js"></script>
+    <script defer src="js/cart.js"></script>
+    <script defer src="js/site.js"></script>
+
 </head>
 
+
 <body data-page="home">
-<header class="navbar">
-  <a class="brand" href="index.html" aria-label="Ikan Salai Bang AL - Beranda">
-    <img src="assets/logo footer.png" alt="Logo Ikan Salai Bang AL">
-  </a>
 
-  <button class="menu-btn" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+    <!-- ==============================
+         HEADER / NAVBAR
+    =============================== -->
 
-  <nav class="nav-links">
-    <a data-nav="home" href="index.html">beranda</a>
-    <a data-nav="products" href="produk.html">produk</a>
-    <a data-nav="contact" href="kontak.html">kontak</a>
-  </nav>
+    <header class="navbar">
 
-  <div class="nav-actions">
-    <button class="cart-open" aria-label="Buka keranjang">
-      <img class="cart-icon" src="assets/keranjang icon putih.png" alt="" onerror="this.onerror=null;this.src='assets/cart-white.svg'">
-      <span class="cart-count">0</span>
-    </button>
-  </div>
-</header>
+        <a class="brand" href="index.html" aria-label="Ikan Salai Bang AL - Beranda">
+            <img src="assets/logo footer.png" alt="Logo Ikan Salai Bang AL">
+        </a>
 
-<main>
-<section class="hero home-hero"><div class="hero-copy"><span class="pill-orange">Ikan Salai Bang AL</span><h1>Nikmatnya Ikan Salai<br><span>Khas Riau</span></h1><p class="hero-tagline">Dari asap, lahir rasa istimewa yang bikin rindu masakan rumah.</p><a class="btn btn-green" href="produk.html">Lihat Produk <span>→</span></a></div><div class="hero-photo"><img src="assets/foto produk headline.png" alt="Produk Ikan Salai Bang AL" onerror="this.onerror=null;this.src='assets/hero-ikan-salai.jpg'"></div></section>
-<section class="benefit-strip section-width"><article><img class="benefit-icon" src="assets/icon kualitas/asap icon.png" alt=""><span>Aroma Asap<br>Tradisional</span></article><article><img class="benefit-icon" src="assets/icon kualitas/kualitas icon.png" alt=""><span>Kualitas<br>Terjaga</span></article><article><img class="benefit-icon" src="assets/icon kualitas/awet icon.png" alt=""><span>Tahan<br>3 Bulan</span></article><article><img class="benefit-icon" src="assets/icon kualitas/pengiriman icon.png" alt=""><span>Pengiriman<br>Seluruh Indonesia</span></article></section>
-<section class="featured section-width"><div class="featured-image"><img src="assets/produk/ikan patin.png" alt="Ikan Salai Patin" onerror="this.onerror=null;this.src='assets/produk/ikan patin.png'"></div><div class="featured-text"><span class="eyebrow">PILIHAN FAVORIT</span><h2>Produk Unggulan Kami</h2><h3><span class="star-mark">★</span>Ikan Salai Patin</h3><p>Ikan Salai Patin menjadi salah satu produk favorit pelanggan Ikan Salai Bang AL. Diolah dengan proses pengasapan tradisional yang menghasilkan aroma asap khas, rasa gurih, dan tekstur daging yang lembut.</p><em>— Ikan Salai Bang AL</em><a class="text-link" href="produk.html">Lihat Semua Produk →</a></div></section>
-<section class="about-section section-width"><div class="about-photo"><img src="assets/tentang-budidaya.jpeg" alt="Area budidaya ikan"></div><div class="about-copy"><span class="eyebrow">CERITA KAMI</span><h2><span>Tentang Ikan</span><span>Salai Bang AL</span></h2><p>Menghadirkan ikan salai khas Riau dengan cita rasa pengasapan tradisional dan bahan baku dari budidaya sendiri.</p><button class="btn btn-green" data-open-modal="about-modal">Lihat Lebih Lanjut <span>⊙</span></button></div></section>
-<section class="inspiration section-width"><div class="section-heading"><span class="eyebrow">IDE MASAK HARI INI</span><h2>Inspirasi Resep</h2><p>Olah ikan salai menjadi hidangan rumahan yang menggugah selera.</p></div><div class="inspiration-grid">
-<article class="recipe-card"><img src="assets/resep/sambal-ikan-salai.png" alt="Sambal Ikan Salai"><div><h3>Sambal Ikan Salai</h3><button class="text-link" data-recipe="sambal">Lihat Resep <span>↗</span></button></div></article>
-<article class="recipe-card"><img src="assets/resep/gulai-ikan-salai.png" alt="Gulai Ikan Salai"><div><h3>Gulai Ikan Salai</h3><button class="text-link" data-recipe="gulai">Lihat Resep <span>↗</span></button></div></article>
-<article class="recipe-card">
-    <img src="assets/resep/mangut-ikan-salai.png" alt="Mangut Ikan Salai">
-    <div>
-        <h3>Mangut Ikan Salai</h3>
-        <button class="text-link" data-recipe="mangut">
-            Lihat Resep <span>↗</span>
+        <button class="menu-btn" aria-label="Buka navigasi" aria-expanded="false">
+            ☰
         </button>
+
+        <nav class="nav-links">
+
+            <a data-nav="home" href="index.html">
+                Beranda
+            </a>
+
+            <a data-nav="products" href="produk.html">
+                Produk
+            </a>
+
+            <a data-nav="contact" href="kontak.html">
+                Kontak
+            </a>
+
+        </nav>
+
+        <div class="nav-actions">
+
+            <button class="cart-open" aria-label="Buka keranjang">
+
+                <img
+                    class="cart-icon"
+                    src="assets/keranjang icon putih.png"
+                    alt=""
+                    onerror="this.onerror=null;this.src='assets/cart-white.svg'">
+
+                <span class="cart-count">0</span>
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- ==============================
+         KONTEN UTAMA
+    =============================== -->
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section class="hero home-hero">
+
+            <div class="hero-copy">
+
+                <span class="pill-orange">
+                    Ikan Salai Bang AL
+                </span>
+
+                <h1>
+                    Nikmatnya Ikan Salai
+                    <br>
+                    <span>Khas Riau</span>
+                </h1>
+
+                <p class="hero-tagline">
+                    Dari asap, lahir rasa istimewa yang bikin rindu masakan rumah.
+                </p>
+
+                <a class="btn btn-green" href="produk.html">
+                    Lihat Produk
+                    <span>→</span>
+                </a>
+
+            </div>
+
+            <div class="hero-photo">
+
+                <img
+                    src="assets/foto produk headline.png"
+                    alt="Produk Ikan Salai Bang AL"
+                    onerror="this.onerror=null;this.src='assets/hero-ikan-salai.jpg'">
+
+            </div>
+
+        </section>
+
+
+        <!-- KEUNGGULAN PRODUK -->
+
+        <section class="benefit-strip section-width">
+
+            <article>
+                <img
+                    class="benefit-icon"
+                    src="assets/icon kualitas/asap icon.png"
+                    alt="">
+
+                <span>
+                    Aroma Asap
+                    <br>
+                    Tradisional
+                </span>
+            </article>
+
+            <article>
+                <img
+                    class="benefit-icon"
+                    src="assets/icon kualitas/kualitas icon.png"
+                    alt="">
+
+                <span>
+                    Kualitas
+                    <br>
+                    Terjaga
+                </span>
+            </article>
+
+            <article>
+                <img
+                    class="benefit-icon"
+                    src="assets/icon kualitas/awet icon.png"
+                    alt="">
+
+                <span>
+                    Tahan
+                    <br>
+                    3 Bulan
+                </span>
+            </article>
+
+            <article>
+                <img
+                    class="benefit-icon"
+                    src="assets/icon kualitas/pengiriman icon.png"
+                    alt="">
+
+                <span>
+                    Pengiriman
+                    <br>
+                    Seluruh Indonesia
+                </span>
+            </article>
+
+        </section>
+
+
+        <!-- PRODUK UNGGULAN -->
+
+        <section class="featured section-width">
+
+            <div class="featured-image">
+
+                <img
+                    src="assets/produk/ikan patin.png"
+                    alt="Ikan Salai Patin">
+
+            </div>
+
+            <div class="featured-text">
+
+                <span class="eyebrow">
+                    PILIHAN FAVORIT
+                </span>
+
+                <h2>
+                    Produk Unggulan Kami
+                </h2>
+
+                <h3>
+                    <span class="star-mark">★</span>
+                    Ikan Salai Patin
+                </h3>
+
+                <p>
+                    Ikan Salai Patin menjadi salah satu produk favorit
+                    pelanggan Ikan Salai Bang AL. Diolah dengan proses
+                    pengasapan tradisional yang menghasilkan aroma asap
+                    khas, rasa gurih, dan tekstur daging yang lembut.
+                </p>
+
+                <em>
+                    — Ikan Salai Bang AL
+                </em>
+
+                <a class="text-link" href="produk.html">
+                    Lihat Semua Produk →
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- TENTANG KAMI -->
+
+        <section class="about-section section-width">
+
+            <div class="about-photo">
+
+                <img
+                    src="assets/tentang-budidaya.jpeg"
+                    alt="Area budidaya ikan">
+
+            </div>
+
+            <div class="about-copy">
+
+                <span class="eyebrow">
+                    CERITA KAMI
+                </span>
+
+                <h2>
+                    <span>Tentang Ikan</span>
+                    <span>Salai Bang AL</span>
+                </h2>
+
+                <p>
+                    Menghadirkan ikan salai khas Riau dengan cita rasa
+                    pengasapan tradisional dan bahan baku dari budidaya sendiri.
+                </p>
+
+                <button class="btn btn-green" data-open-modal="about-modal">
+                    Lihat Lebih Lanjut
+                    <span>⊙</span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- INSPIRASI RESEP -->
+
+        <section class="inspiration section-width">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">
+                    IDE MASAK HARI INI
+                </span>
+
+                <h2>
+                    Inspirasi Resep
+                </h2>
+
+                <p>
+                    Olah ikan salai menjadi hidangan rumahan yang
+                    menggugah selera.
+                </p>
+
+            </div>
+
+
+            <div class="inspiration-grid">
+
+                <!-- RESEP 1 -->
+
+                <article class="recipe-card">
+
+                    <img
+                        src="assets/resep/sambal-ikan-salai.png"
+                        alt="Sambal Ikan Salai">
+
+                    <div>
+
+                        <h3>
+                            Sambal Ikan Salai
+                        </h3>
+
+                        <button class="text-link" data-recipe="sambal">
+                            Lihat Resep
+                            <span>↗</span>
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- RESEP 2 -->
+
+                <article class="recipe-card">
+
+                    <img
+                        src="assets/resep/gulai-ikan-salai.png"
+                        alt="Gulai Ikan Salai">
+
+                    <div>
+
+                        <h3>
+                            Gulai Ikan Salai
+                        </h3>
+
+                        <button class="text-link" data-recipe="gulai">
+                            Lihat Resep
+                            <span>↗</span>
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- RESEP 3 -->
+
+                <article class="recipe-card">
+
+                    <img
+                        src="assets/resep/mangut-ikan-salai.png"
+                        alt="Mangut Ikan Salai">
+
+                    <div>
+
+                        <h3>
+                            Mangut Ikan Salai
+                        </h3>
+
+                        <button class="text-link" data-recipe="mangut">
+                            Lihat Resep
+                            <span>↗</span>
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CALL TO ACTION -->
+
+        <section class="cta-band section-width">
+
+            <div>
+
+                <span class="eyebrow">
+                    DARI ASAP, LAHIR RASA
+                </span>
+
+                <h2>
+                    Sudah Siap Menikmati Ikan Salai?
+                </h2>
+
+                <p>
+                    Pesan sekarang dan hadirkan cita rasa khas Riau di rumah.
+                </p>
+
+            </div>
+
+            <a
+                class="btn btn-light"
+                href="https://wa.me/6288211745140"
+                target="_blank"
+                rel="noopener">
+
+                <img src="assets/social/whatsapp.png" alt="">
+
+                Pesan via WhatsApp
+
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==============================
+         Bagian Footer
+    =============================== -->
+
+    <footer class="footer">
+
+        <div class="footer-grid">
+
+
+            <!-- KOLOM KIRI: LOGO DAN IDENTITAS -->
+
+            <div class="footer-brand">
+
+                <a href="index.html" aria-label="Beranda Ikan Salai Bang AL">
+
+                    <img
+                        src="assets/logo footer.png"
+                        alt="Logo Ikan Salai Bang AL">
+
+                </a>
+
+                <h3>
+                    Ikan Salai Bang AL
+                </h3>
+
+                <small>
+                    © 2026 Ikan Salai Bang AL
+                    <br>
+                    Hak Cipta Dilindungi.
+                </small>
+
+            </div>
+
+
+            <!-- KOLOM TENGAH: NAVIGASI -->
+
+            <nav class="footer-nav" aria-label="Navigasi footer">
+
+                <a href="index.html">
+                    Beranda
+                </a>
+
+                <a href="produk.html">
+                    Produk
+                </a>
+
+                <a href="kontak.html">
+                    Kontak
+                </a>
+
+            </nav>
+
+
+            <!-- KOLOM KANAN: SOSIAL MEDIA DAN LOKASI -->
+
+            <div class="social-list">
+
+
+                <!-- FACEBOOK -->
+
+                <a
+                    href="https://www.facebook.com/share/14z3rW74mfv/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-social="facebook"
+                    aria-label="Facebook">
+
+                    <img
+                        src="assets/social/facebook.png"
+                        alt="Facebook">
+
+                    <span>
+                        @ikansalaibang.al
+                    </span>
+
+                </a>
+
+
+                <!-- INSTAGRAM -->
+
+                <a
+                    href="https://www.instagram.com/1kansalai.al/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-social="instagram"
+                    aria-label="Instagram">
+
+                    <img
+                        src="assets/social/instagram.png"
+                        alt="Instagram">
+
+                    <span>
+                        @1kansalai.al
+                    </span>
+
+                </a>
+
+
+                <!-- TIKTOK -->
+
+                <a
+                    href="https://www.tiktok.com/@ikan.salai.bang.al"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-social="tiktok"
+                    aria-label="TikTok">
+
+                    <img
+                        src="assets/social/tiktok.png"
+                        alt="TikTok">
+
+                    <span>
+                        @ikan.salai.bang.al
+                    </span>
+
+                </a>
+
+
+                <!-- LOKASI GOOGLE MAPS -->
+
+                <a
+                    class="location-link"
+                    href="https://share.google/3rCTIOL6OlHWX2VcC"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Lokasi Ikan Salai Bang AL">
+
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+
+                        <path
+                            d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.8">
+
+                        </path>
+
+                        <circle
+                            cx="12"
+                            cy="10"
+                            r="2.5"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.8">
+
+                        </circle>
+
+                    </svg>
+
+                    <span>
+                        Lokasi Ikan Salai Bang AL
+                    </span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- MOTIF FOOTER -->
+
+        <div class="footer-pattern" aria-hidden="true"></div>
+
+    </footer>
+
+
+    <!-- ==============================
+         MODAL TENTANG KAMI
+    =============================== -->
+
+    <div class="modal" id="about-modal" aria-hidden="true">
+
+        <div class="modal-card about-modal-card">
+
+            <button class="modal-close" aria-label="Tutup">
+                ×
+            </button>
+
+            <span class="eyebrow">
+                CERITA KAMI
+            </span>
+
+            <h2>
+                <span>Tentang Ikan</span>
+                <span>Salai Bang AL</span>
+            </h2>
+
+            <div class="modal-body">
+
+                <p>
+                    <strong>Ikan Salai Bang AL</strong> merupakan UMKM
+                    yang bergerak di bidang pengolahan dan penjualan
+                    ikan salai khas Riau. Kami menghadirkan ikan salai
+                    dengan cita rasa khas hasil pengasapan tradisional
+                    yang cocok dinikmati sebagai hidangan keluarga.
+                </p>
+
+                <p>
+                    Salah satu keunggulan kami adalah bahan baku ikan
+                    yang berasal dari hasil budidaya sendiri. Dengan
+                    demikian, proses penyediaan bahan baku dapat lebih
+                    terkontrol sehingga kualitas ikan tetap terjaga
+                    sebelum diolah menjadi produk ikan salai.
+                </p>
+
+                <p>
+                    Produk Ikan Salai Bang AL memiliki daya tahan
+                    hingga <strong>3 bulan</strong> dengan penyimpanan
+                    yang tepat. Kami juga melayani pengiriman ke
+                    seluruh wilayah Indonesia agar cita rasa ikan
+                    salai khas Riau dapat dinikmati oleh pelanggan
+                    dari berbagai daerah.
+                </p>
+
+                <p>
+                    Berlokasi di <strong>Jalan Uka, Pekanbaru, Riau</strong>,
+                    Ikan Salai Bang AL terus berupaya menghadirkan
+                    produk berkualitas dengan cita rasa khas yang
+                    membawa kelezatan ikan salai dari Riau ke seluruh Indonesia.
+                </p>
+
+                <p class="modal-tagline">
+                    <strong>
+                        Ikan Salai Bang AL — Dari Asap, Lahir Rasa!
+                    </strong>
+                </p>
+
+            </div>
+
+        </div>
+
     </div>
-</article>
-</div></section>
-<section class="cta-band section-width"><div><span class="eyebrow">DARI ASAP, LAHIR RASA</span><h2>Sudah Siap Menikmati Ikan Salai?</h2><p>Pesan sekarang dan hadirkan cita rasa khas Riau di rumah.</p></div><a class="btn btn-light" href="https://wa.me/6288211745140" target="_blank" rel="noopener"><img src="assets/social/whatsapp.png" alt="">Pesan via WhatsApp</a></section>
-</main><footer class="footer">
-  <div class="footer-grid">
-    <a class="footer-brand" href="index.html" aria-label="Ikan Salai Bang AL - Beranda">
-      <img src="assets/logo footer.png" alt="Logo Ikan Salai Bang AL">
-      <small>© 2026 Ikan Salai Bang AL<br>Hak Cipta Dilindungi.</small>
-    </a>
-    <nav aria-label="Navigasi footer">
-      <a href="index.html">Beranda</a>
-      <a href="produk.html">Produk</a>
-      <a href="kontak.html">Kontak</a>
-    </nav>
-    <div class="social-list">
-      <a href="#" data-social="facebook" aria-label="Facebook"><img src="assets/social/facebook.png" alt=""><span>@ikansalaibang.al</span></a>
-      <a href="#" data-social="instagram" aria-label="Instagram"><img src="assets/social/instagram.png" alt=""><span>@1kansalai.al</span></a>
-      <a href="#" data-social="tiktok" aria-label="TikTok"><img src="assets/social/tiktok.png" alt=""><span>@ikan.salai.bang.al</span></a>
+
+
+    <!-- ==============================
+         MODAL RESEP
+    =============================== -->
+
+    <div class="modal" id="recipe-modal" aria-hidden="true">
+
+        <div class="modal-card recipe-modal-card">
+
+            <button class="modal-close" aria-label="Tutup">
+                ×
+            </button>
+
+            <div class="recipe-modal-content"></div>
+
+        </div>
+
     </div>
-  </div>
-  <div class="footer-pattern" aria-hidden="true"></div>
-</footer>
-<div class="modal" id="about-modal" aria-hidden="true"><div class="modal-card about-modal-card"><button class="modal-close" aria-label="Tutup">×</button><span class="eyebrow">CERITA KAMI</span><h2><span>Tentang Ikan</span><span>Salai Bang AL</span></h2><div class="modal-body"><p><strong>Ikan Salai Bang AL</strong> merupakan UMKM yang bergerak di bidang pengolahan dan penjualan ikan salai khas Riau. Kami menghadirkan ikan salai dengan cita rasa khas hasil pengasapan tradisional yang cocok dinikmati sebagai hidangan keluarga.</p><p>Salah satu keunggulan kami adalah bahan baku ikan yang berasal dari hasil budidaya sendiri. Dengan demikian, proses penyediaan bahan baku dapat lebih terkontrol sehingga kualitas ikan tetap terjaga sebelum diolah menjadi produk ikan salai.</p><p>Produk Ikan Salai Bang AL memiliki daya tahan hingga <strong>3 bulan</strong> dengan penyimpanan yang tepat. Kami juga melayani pengiriman ke seluruh wilayah Indonesia agar cita rasa ikan salai khas Riau dapat dinikmati oleh pelanggan dari berbagai daerah.</p><p>Berlokasi di <strong>Jalan Uka, Pekanbaru, Riau</strong>, Ikan Salai Bang AL terus berupaya menghadirkan produk berkualitas dengan cita rasa khas yang membawa kelezatan ikan salai dari Riau ke seluruh Indonesia.</p><p class="modal-tagline"><strong>Ikan Salai Bang AL — Dari Asap, Lahir Rasa!</strong></p></div></div></div>
-<div class="modal" id="recipe-modal" aria-hidden="true"><div class="modal-card recipe-modal-card"><button class="modal-close" aria-label="Tutup">×</button><div class="recipe-modal-content"></div></div></div>
-<div class="toast" role="status" aria-live="polite"></div>
-<div class="drawer-backdrop"></div><aside class="cart-drawer" aria-label="Keranjang belanja" aria-hidden="true">
- <div class="drawer-head"><div><span class="eyebrow">PESANAN KAMU</span><h2>Keranjang Belanja</h2></div><button class="cart-close" aria-label="Tutup keranjang">×</button></div>
- <div class="cart-items"></div><div class="cart-empty">Keranjang kamu masih kosong. Yuk, pilih ikan salai favoritmu!</div>
- <div class="cart-summary"><div class="summary-line"><span>Subtotal</span><strong class="cart-subtotal">Rp0</strong></div><p class="price-warning" hidden>Harga beberapa produk perlu dikonfirmasi melalui WhatsApp.</p><button class="btn btn-brown checkout-start">Lanjut Pesan</button></div>
-</aside>
-<div class="checkout-modal" aria-hidden="true"><div class="checkout-card"><button class="checkout-close" aria-label="Tutup">×</button><span class="eyebrow">SELANGKAH LAGI</span><h2>Data Pemesan</h2><p>Lengkapi data berikut sebelum mengirim pesanan.</p><form id="checkout-form"><label>Nama lengkap<input name="name" required placeholder="Masukkan nama lengkap"></label><label>Nomor WhatsApp<input name="phone" required inputmode="tel" placeholder="08xxxxxxxxxx"></label><label>Catatan pesanan<textarea name="notes" rows="2" placeholder="Alamat atau catatan tambahan"></textarea></label><button class="btn btn-brown" type="submit">Konfirmasi Pesanan via WhatsApp</button></form><small>Pesanan akan dikirim ke WhatsApp untuk konfirmasi harga dan ketersediaan.</small></div></div></body></html>
+
+
+    <!-- NOTIFIKASI TOAST -->
+
+    <div class="toast" role="status" aria-live="polite"></div>
+
+
+    <!-- ==============================
+         KERANJANG BELANJA
+    =============================== -->
+
+    <div class="drawer-backdrop"></div>
+
+    <aside
+        class="cart-drawer"
+        aria-label="Keranjang belanja"
+        aria-hidden="true">
+
+        <div class="drawer-head">
+
+            <div>
+
+                <span class="eyebrow">
+                    PESANAN KAMU
+                </span>
+
+                <h2>
+                    Keranjang Belanja
+                </h2>
+
+            </div>
+
+            <button class="cart-close" aria-label="Tutup keranjang">
+                ×
+            </button>
+
+        </div>
+
+
+        <div class="cart-items"></div>
+
+
+        <div class="cart-empty">
+            Keranjang kamu masih kosong.
+            Yuk, pilih ikan salai favoritmu!
+        </div>
+
+
+        <div class="cart-summary">
+
+            <div class="summary-line">
+
+                <span>
+                    Subtotal
+                </span>
+
+                <strong class="cart-subtotal">
+                    Rp0
+                </strong>
+
+            </div>
+
+            <p class="price-warning" hidden>
+                Harga beberapa produk perlu dikonfirmasi melalui WhatsApp.
+            </p>
+
+            <button class="btn btn-brown checkout-start">
+                Lanjut Pesan
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ==============================
+         CHECKOUT MODAL
+    =============================== -->
+
+    <div class="checkout-modal" aria-hidden="true">
+
+        <div class="checkout-card">
+
+            <button class="checkout-close" aria-label="Tutup">
+                ×
+            </button>
+
+            <span class="eyebrow">
+                SELANGKAH LAGI
+            </span>
+
+            <h2>
+                Data Pemesan
+            </h2>
+
+            <p>
+                Lengkapi data berikut sebelum mengirim pesanan.
+            </p>
+
+
+            <form id="checkout-form">
+
+                <label>
+                    Nama lengkap
+
+                    <input
+                        name="name"
+                        required
+                        placeholder="Masukkan nama lengkap">
+                </label>
+
+
+                <label>
+                    Nomor WhatsApp Anda
+
+                    <input
+                        name="phone"
+                        required
+                        inputmode="tel"
+                        placeholder="08xxxxxxxxxx">
+                </label>
+
+
+                <label>
+                    Catatan pesanan
+
+                    <textarea
+                        name="notes"
+                        rows="2"
+                        placeholder="Alamat atau catatan tambahan"></textarea>
+                </label>
+
+
+                <button class="btn btn-brown" type="submit">
+                    Konfirmasi Pesanan via WhatsApp
+                </button>
+
+            </form>
+
+
+            <small>
+                Pesanan akan dikirim ke WhatsApp untuk konfirmasi
+                harga dan ketersediaan.
+            </small>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
